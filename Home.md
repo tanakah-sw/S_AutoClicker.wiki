@@ -1,3 +1,5 @@
+S_AutoClicker is an auto click tool.
+
 "S_AutoClicker" privacy policy
 
 1. Any data that could in any way identify the User is not collected by the application or made available by the Service Provider to any third parties.
