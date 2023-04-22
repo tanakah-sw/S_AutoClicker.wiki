@@ -6,4 +6,4 @@ S_AutoClicker is an auto click tool.
 
 2. When using the application, application data is saved (last used file, application settings). Such data is saved on the User's device.
 
-If you have any questions or concerns, please contact: 4porte@gmial.com
+If you have any questions or concerns, please contact: 4porte@gmail.com
